@@ -1,2 +1,6 @@
+# O arquivo .gitignore serve para informar ao Git quais arquivos e pastas ele deve ignorar, ou seja, 
+# não deve acompanhar no controle de versão do seu projeto.
+
 # Arquivos compilados do Java
 *.class
+# A linha acima significa que o Git vai ignorar todos os arquivos com extensão .class.
