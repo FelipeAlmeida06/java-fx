@@ -28,12 +28,12 @@ Sistema-JavaFX/
 
 🚀 Lista de Projetos Desenvolvidos:
 
-1. [Alternar](#alternar)
-2. [Calculadora de IMC](#calculadora-de-imc)
-3. [Conversor de Moedas](#conversor-de-moedas)
-4. [Conversor de Temperaturas](#conversor-de-temperaturas)
-5. [Jogo de Adivinhação](#jogo-de-adivinhação)
-6. [Sistema Simples de Login](#sistema-simples-de-login)
+1. 🔄 Alternar
+2. ⚖️ Calculadora de IMC
+3. 💱 Conversor de Moedas
+4. 🌡️ Conversor de Temperaturas
+5. 🎯 Jogo de Adivinhação
+6. 🔐 Sistema Simples de Login
 
 ## 1. 🔄 Alternar
 
