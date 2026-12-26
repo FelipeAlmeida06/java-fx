@@ -3,6 +3,15 @@ Sistema JavaFX — Coleção de Projetos em Java ☕
 
 Repositório desenvolvido com o objetivo de praticar e aprimorar conhecimentos em Java, por meio de seis projetos independentes que exploram conceitos fundamentais de programação, lógica, operações matemáticas, conversões e interação com o usuário.
 
+
+Antes de tudo, clone o repositório completo:
+
+**1. Clone o repositório:**
+
+```bash
+git clone https://github.com/FelipeAlmeida06/java-fx.git
+```
+
 📂 Estrutura do Repositório
 
 O repositório está organizado em uma pasta principal chamada Sistema JavaFX, que contém seis projetos independentes.
@@ -32,9 +41,38 @@ Sistema-JavaFX/
 5. [Jogo de Adivinhação](#5-jogo-de-adivinhação)
 6. [Sistema Simples de Login](#6-sistema-simples-de-login)
 
-## 1. Alternar
+## 1. 🔄 Alternar
 
-Alternar entre telas.
+Sistema simples que permite alternar entre duas telas diferentes.
+
+Funcionalidades:
+
+- Exibição de duas telas distintas.
+
+- Alternância entre as telas por meio de uma interação do usuário.
+
+- Aplicação de conceitos básicos de navegação e controle de telas.
+
+### ▶️ Como executar:
+
+**1. Entre na pasta raiz do repositório:**
+
+```bash
+cd Sistemas-JavaFX
+```
+
+**2. Acesse a pasta do projeto:**
+
+```bash
+cd alternar
+```
+
+**3. Compile e execute o programa:**
+
+```bash
+javac Alternar.java
+java Alternar
+```
 
 ## 2. Calculadora de IMC
 
@@ -55,3 +93,5 @@ Jogo de Adivinhação de numeros entre 0 a 20.
 ## 6. Sistema Simples de Login
 
 Sistema Simples de Login informando nome e senha.
+
+ABCDEFG
